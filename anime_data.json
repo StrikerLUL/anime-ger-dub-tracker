@@ -2162,20 +2162,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 19496,
-      "title": "Exorcism Chronicles: The Beginning",
-      "url": "https://www.anisearch.de/anime/19496,toemarok",
-      "image": "https://cdn.anisearch.de/images/anime/cover/19/19496_400.webp",
-      "info": "Film, 1 (2025)",
-      "year": 2025,
-      "type": "Film",
-      "episodes": 1,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-11-14T12:48:46Z"
-    },
-    {
       "id": 17386,
       "title": "Fire Force: Staffel 3",
       "url": "https://www.anisearch.de/anime/17386,enen-no-shouboutai-san-no-shou",
@@ -3268,25 +3254,18 @@
       "source": "anime2you.de",
       "published": "2026-10-31T14:39:18Z",
       "summary": "Die IMAX Corporation gab vor Kurzem bekannt, dass der kommende Film »Godzilla Minus Zero« auch in Deutschland im IMAX-Format auf der großen Leinwand gezeigt wird. Wir fassen nachfo…"
-    },
-    {
-      "title": "Zwei Anime-Neuzugänge auf Deutsch bei Crunchyroll",
-      "url": "https://www.anime2you.de/news/1065119/crunchyroll-detective-is-already-dead-synchro-und-mehr/",
-      "source": "anime2you.de",
-      "published": "2026-10-28T16:19:29Z",
-      "summary": "Der Streaming-Dienst Crunchyroll hat sein Anime-Programm heute um zwei weitere Serien mit deutscher Synchronisation erweitert. Wir fassen zusammen. Zwei Neuzugänge auf Deutsch Bei…"
     }
   ],
-  "timestamp": "2026-11-25T16:36:28Z",
-  "data_changed_at": "2026-11-25T16:36:28Z",
-  "data_hash": "772c2807f20212fbab28996296aa16c9e860e22e3c177e181af44a7c20605f51",
+  "timestamp": "2026-11-28T14:52:12Z",
+  "data_changed_at": "2026-11-28T14:52:12Z",
+  "data_hash": "432234d800c72f8d9d902376ebd08f1dc917f39530731b44db7d8ce53f754c29",
   "counts": {
     "kommende": 30,
-    "aktuelle": 204,
+    "aktuelle": 203,
     "abgeschlossen": 0,
-    "news": 32
+    "news": 31
   },
-  "total": 234,
+  "total": 233,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3306,5 +3285,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-11-27T15:56:07Z"
+  "updated_at": "2026-11-28T14:52:12Z"
 }
