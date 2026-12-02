@@ -2358,6 +2358,19 @@
       "missing_since": "2026-11-25T16:36:28Z"
     },
     {
+      "id": 18563,
+      "title": "Lazarus",
+      "url": "https://www.anisearch.de/anime/18563,lazarus",
+      "image": "https://cdn.anisearch.de/images/anime/cover/18/18563_400.webp",
+      "info": "TV-Serie, 13 (2025)",
+      "year": 2025,
+      "type": "TV-Serie",
+      "episodes": 13,
+      "status": "aktuelle",
+      "first_seen": "2026-12-02T00:51:03Z",
+      "expires_at": "2027-12-02T00:51:03Z"
+    },
+    {
       "id": 20563,
       "title": "Let’s Play",
       "url": "https://www.anisearch.de/anime/20563,lets-play-quest-darake-no-my-life",
@@ -2773,7 +2786,8 @@
       "episodes": 12,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-02T00:51:03Z"
     },
     {
       "id": 16578,
@@ -3233,32 +3247,18 @@
       "source": "anime2you.de",
       "published": "2026-11-04T16:22:53Z",
       "summary": "Der Streaming-Dienst Disney+ hat sein Anime-Programm in den letzten Tagen mit zwei weiteren Neuzugängen aufgestockt. Wir fassen die Details zusammen. Zwei Anime-Neuzugänge Zu den n…"
-    },
-    {
-      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 45/2026",
-      "url": "https://www.anime2you.de/news/1066723/anime-tv-programm-45-2026/",
-      "source": "anime2you.de",
-      "published": "2026-11-01T23:15:18Z",
-      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
-    },
-    {
-      "title": "ProSieben MAXX zeigt »Wandering Witch: Elainas Reise« als TV-Premiere",
-      "url": "https://www.anime2you.de/news/1066039/prosieben-maxx-zeigt-wandering-witch-elainas-reise/",
-      "source": "anime2you.de",
-      "published": "2026-11-01T19:08:13Z",
-      "summary": "Im Dezember 2026 kehrt die »Anime Night« zu ProSieben MAXX zurück. Passend dazu hat der Free-TV-Sender die deutsche TV-Premiere von »Wandering Witch: Elainas Reise« angekündigt. Wi…"
     }
   ],
-  "timestamp": "2026-11-28T14:52:12Z",
-  "data_changed_at": "2026-11-28T14:52:12Z",
-  "data_hash": "432234d800c72f8d9d902376ebd08f1dc917f39530731b44db7d8ce53f754c29",
+  "timestamp": "2026-12-02T00:51:03Z",
+  "data_changed_at": "2026-12-02T00:51:03Z",
+  "data_hash": "63c77166d2c191179746e36443761682d5ab8ffdd25786ea988edd1e8e432f54",
   "counts": {
     "kommende": 30,
-    "aktuelle": 203,
+    "aktuelle": 204,
     "abgeschlossen": 0,
-    "news": 30
+    "news": 28
   },
-  "total": 233,
+  "total": 234,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3278,5 +3278,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-11-30T17:58:51Z"
+  "updated_at": "2026-12-02T00:51:03Z"
 }
