@@ -394,6 +394,19 @@
   ],
   "aktuelle": [
     {
+      "id": 18939,
+      "title": "The One Piece",
+      "url": "https://www.anisearch.de/anime/18939,the-one-piece",
+      "image": "https://cdn.anisearch.de/images/anime/cover/18/18939_400.webp",
+      "info": "Web, 7 (2027)",
+      "year": 2027,
+      "type": "Web",
+      "episodes": 7,
+      "status": "aktuelle",
+      "first_seen": "2026-12-03T05:59:54Z",
+      "expires_at": "2027-12-03T05:59:54Z"
+    },
+    {
       "id": 19245,
       "title": "A New Dawn",
       "url": "https://www.anisearch.de/anime/19245,hana-rokushou-ga-akeru-hi-ni",
@@ -2237,7 +2250,8 @@
       "episodes": 12,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-03T05:59:54Z"
     },
     {
       "id": 16986,
@@ -3053,6 +3067,20 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Netflix enthüllt Termin des »One Piece«-Reboots + Synchro-Trailer",
+      "url": "https://www.anime2you.de/news/1080122/netflix-one-piece-reboot-termin/",
+      "source": "anime2you.de",
+      "published": "2026-12-02T17:00:05Z",
+      "summary": "Der Streaming-Dienst Netflix hat heute den konkreten Starttermin des kommenden Anime-Reboots von »One Piece« enthüllt. Einen neuen Trailer findet ihr weiter unten sowohl auf Deutsc…"
+    },
+    {
+      "title": "Termin der neuen »Pokémon«-Aktion bei McDonald’s Deutschland",
+      "url": "https://www.anime2you.de/news/1079760/pokemon-aktion-mcdonalds-deutschland-termin/",
+      "source": "anime2you.de",
+      "published": "2026-12-02T16:28:52Z",
+      "summary": "Die Fast-Food-Kette McDonald’s bringt »Pokémon« zurück ins Happy Meal: Die neue Aktion startet am morgigen 3. Dezember 2026 in Deutschland und Österreich. Fans können sich auf Samm…"
+    },
+    {
       "title": "TV-Guide: Anime im deutschen Fernsehen in KW 49/2026",
       "url": "https://www.anime2you.de/news/1078367/anime-tv-programm-49-2026/",
       "source": "anime2you.de",
@@ -3249,16 +3277,16 @@
       "summary": "Der Streaming-Dienst Disney+ hat sein Anime-Programm in den letzten Tagen mit zwei weiteren Neuzugängen aufgestockt. Wir fassen die Details zusammen. Zwei Anime-Neuzugänge Zu den n…"
     }
   ],
-  "timestamp": "2026-12-02T00:51:03Z",
-  "data_changed_at": "2026-12-02T00:51:03Z",
-  "data_hash": "63c77166d2c191179746e36443761682d5ab8ffdd25786ea988edd1e8e432f54",
+  "timestamp": "2026-12-03T05:59:54Z",
+  "data_changed_at": "2026-12-03T05:59:54Z",
+  "data_hash": "f21a66df2eb115bbb659126a6f4faa2223f75a0b9b86b24c51f6f14d709003dd",
   "counts": {
     "kommende": 30,
-    "aktuelle": 204,
+    "aktuelle": 205,
     "abgeschlossen": 0,
-    "news": 28
+    "news": 30
   },
-  "total": 234,
+  "total": 235,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3278,5 +3306,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-02T00:51:03Z"
+  "updated_at": "2026-12-03T05:59:54Z"
 }
