@@ -3067,6 +3067,34 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "RTL ZWEI zeigt »Das letzte Einhorn« auch an Weihnachten 2026",
+      "url": "https://www.anime2you.de/news/1080346/das-letzte-einhorn-weihnachten-2026-termine/",
+      "source": "anime2you.de",
+      "published": "2026-12-03T18:28:43Z",
+      "summary": "Für viele gehört »Das letzte Einhorn« genauso zu Weihnachten wie der geschmückte Tannenbaum. Auch in diesem Jahr ist der Zeichentrickklassiker wieder im deutschen und österreichisc…"
+    },
+    {
+      "title": "McDonald’s Deutschland enthüllt Trailer und neue Bilder zur »Pokémon«-Aktion",
+      "url": "https://www.anime2you.de/news/1080299/mcdonalds-pokemon-aktion-trailer-bilder/",
+      "source": "anime2you.de",
+      "published": "2026-12-03T18:22:44Z",
+      "summary": "Die Fast-Food-Kette McDonald’s feiert das Comeback von »Pokémon« im Happy Meal mit einem eigens produzierten Werbespot, den ihr euch weiter unten in diesem Artikel ansehen könnt. Z…"
+    },
+    {
+      "title": "Die größten Anime-Suchtrends des Jahres 2026 laut Yahoo! Japan",
+      "url": "https://www.anime2you.de/news/1080327/yahoo-japan-suchtrends-des-jahres-2026/",
+      "source": "anime2you.de",
+      "published": "2026-12-03T18:15:48Z",
+      "summary": "Die Suchmaschine Yahoo! Japan hat heute die Ergebnisse ihrer alljährlichen »Search Awards« veröffentlicht. Doch welche Anime und Synchronsprecher konnten im Laufe des Jahres 2026 b…"
+    },
+    {
+      "title": "MagentaTV schaltet »Naruto«-Sender ohne Vorankündigung ab",
+      "url": "https://www.anime2you.de/news/1079790/magentatv-schaltet-naruto-sender-ab/",
+      "source": "anime2you.de",
+      "published": "2026-12-03T12:18:11Z",
+      "summary": "Die Deutsche Telekom hat das Senderportfolio von MagentaTV um einen Anime-Kanal reduziert: Der kostenlose FAST-Channel »Naruto« ist bereits seit einiger Zeit nicht mehr empfangbar.…"
+    },
+    {
       "title": "Netflix enthüllt Termin des »One Piece«-Reboots + Synchro-Trailer",
       "url": "https://www.anime2you.de/news/1080122/netflix-one-piece-reboot-termin/",
       "source": "anime2you.de",
@@ -3284,7 +3312,7 @@
     "kommende": 30,
     "aktuelle": 205,
     "abgeschlossen": 0,
-    "news": 30
+    "news": 34
   },
   "total": 235,
   "source": "anisearch.de",
@@ -3306,5 +3334,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-03T05:59:54Z"
+  "updated_at": "2026-12-04T06:40:42Z"
 }
