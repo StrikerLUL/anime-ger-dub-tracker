@@ -313,20 +313,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 5278,
-      "title": "Strike Witches 2",
-      "url": "https://www.anisearch.de/anime/5278,strike-witches-2",
-      "image": "https://cdn.anisearch.de/images/anime/cover/5/5278_400.webp",
-      "info": "TV-Serie, 12 (2010)",
-      "year": 2010,
-      "type": "TV-Serie",
-      "episodes": 12,
-      "status": "kommende",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-11-21T13:59:17Z"
-    },
-    {
       "id": 289,
       "title": "Devil Lady",
       "url": "https://www.anisearch.de/anime/289,devilman-lady",
@@ -2476,20 +2462,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 20403,
-      "title": "Mononoke The Movie: Chapter II – The Ashes of Rage",
-      "url": "https://www.anisearch.de/anime/20403,gekijouban-mononoke-hinezumi",
-      "image": "https://cdn.anisearch.de/images/anime/cover/20/20403_400.webp",
-      "info": "Film, 1 (2025)",
-      "year": 2025,
-      "type": "Film",
-      "episodes": 1,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-11-21T13:59:17Z"
-    },
-    {
       "id": 15094,
       "title": "Moonrise",
       "url": "https://www.anisearch.de/anime/15094,moonrise",
@@ -2657,20 +2629,6 @@
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
       "expires_at": "2027-09-16T12:29:01Z"
-    },
-    {
-      "id": 20154,
-      "title": "Pokémon: Dragoran – Besondere Lieferung",
-      "url": "https://www.anisearch.de/anime/20154,kairyuu-to-yuubinya-san",
-      "image": "https://cdn.anisearch.de/images/anime/cover/20/20154_400.webp",
-      "info": "Web, 1 (2025)",
-      "year": 2025,
-      "type": "Web",
-      "episodes": 1,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-11-21T13:59:17Z"
     },
     {
       "id": 19989,
@@ -3067,6 +3025,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Zehn Studio-Ghibli-Filme morgen im deutschen Fernsehen",
+      "url": "https://www.anime2you.de/news/1081013/zehn-ghibli-filme-auf-prosieben-fun/",
+      "source": "anime2you.de",
+      "published": "2026-12-05T13:18:06Z",
+      "summary": "Am morgigen Nikolaustag kommen Anime-Fans beim Pay-TV-Sender ProSieben FUN auf ihre Kosten: Ein großer Ghibli-Marathon mit zehn Filmklassikern steht auf dem Programm. Wir fassen zu…"
+    },
+    {
       "title": "RTL ZWEI zeigt »Das letzte Einhorn« auch an Weihnachten 2026",
       "url": "https://www.anime2you.de/news/1080346/das-letzte-einhorn-weihnachten-2026-termine/",
       "source": "anime2you.de",
@@ -3296,25 +3261,18 @@
       "source": "anime2you.de",
       "published": "2026-11-05T17:15:27Z",
       "summary": "Die im letzten Monat erschienene neue »ANIME HITS«-CD hat es in die deutschen Albumcharts geschafft und konnte sich dabei auf Anhieb eine der vorderen Platzierungen sichern. Wir fa…"
-    },
-    {
-      "title": "Zwei Anime-Neuzugänge ab sofort auf Deutsch bei Disney+",
-      "url": "https://www.anime2you.de/news/1067193/disney-plus-honey-lemon-soda-und-mehr-verfuegbar/",
-      "source": "anime2you.de",
-      "published": "2026-11-04T16:22:53Z",
-      "summary": "Der Streaming-Dienst Disney+ hat sein Anime-Programm in den letzten Tagen mit zwei weiteren Neuzugängen aufgestockt. Wir fassen die Details zusammen. Zwei Anime-Neuzugänge Zu den n…"
     }
   ],
-  "timestamp": "2026-12-03T05:59:54Z",
-  "data_changed_at": "2026-12-03T05:59:54Z",
-  "data_hash": "f21a66df2eb115bbb659126a6f4faa2223f75a0b9b86b24c51f6f14d709003dd",
+  "timestamp": "2026-12-05T14:59:53Z",
+  "data_changed_at": "2026-12-05T14:59:53Z",
+  "data_hash": "4d27a9cff0600900237a42dbfb6165d514ba33a5441e7bbd4896883374a999c5",
   "counts": {
-    "kommende": 30,
-    "aktuelle": 205,
+    "kommende": 29,
+    "aktuelle": 203,
     "abgeschlossen": 0,
     "news": 34
   },
-  "total": 235,
+  "total": 232,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3334,5 +3292,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-04T06:40:42Z"
+  "updated_at": "2026-12-05T14:59:53Z"
 }
