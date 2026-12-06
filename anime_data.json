@@ -3025,7 +3025,14 @@
   "abgeschlossen": [],
   "news": [
     {
-      "title": "Zehn Studio-Ghibli-Filme morgen im deutschen Fernsehen",
+      "title": "»Demon Slayer: Infinity Castle« erscheint in Deutschland auf Blu-ray",
+      "url": "https://www.anime2you.de/news/1081286/demon-slayer-infinity-castle-blu-ray-release-deutschland/",
+      "source": "anime2you.de",
+      "published": "2026-12-06T14:46:22Z",
+      "summary": "Gute Nachrichten für alle Fans von »Demon Slayer«, die auf einen Disc-Release des ersten »Infinity Castle«-Films warten: Wie Crunchyroll nun bestätigte, soll der Kinohit demnächst…"
+    },
+    {
+      "title": "Zehn Ghibli-Filme am Sonntag im deutschen Fernsehen",
       "url": "https://www.anime2you.de/news/1081013/zehn-ghibli-filme-auf-prosieben-fun/",
       "source": "anime2you.de",
       "published": "2026-12-05T13:18:06Z",
@@ -3233,34 +3240,6 @@
       "source": "anime2you.de",
       "published": "2026-11-06T19:29:45Z",
       "summary": "Der kostenlose Streaming-Dienst Pluto TV hat sein Anime-Angebot erneut mit zwei Neuzugängen aufgestockt. Wir fassen alle Details zusammen. Zwei Anime-Neuzugänge Nachdem Pluto TV be…"
-    },
-    {
-      "title": "Prime Video nimmt zwei Anime-Serien auf Deutsch ins Programm",
-      "url": "https://www.anime2you.de/news/1068059/prime-video-devils-crest-und-mehr/",
-      "source": "anime2you.de",
-      "published": "2026-11-06T14:45:14Z",
-      "summary": "Der Streaming-Dienst Prime Video hat sein Anime-Angebot in den letzten Tagen um zwei neue Titel erweitert. Wir fassen die Details zusammen. Zwei Anime-Neuzugänge Die 13-teilige Ser…"
-    },
-    {
-      "title": "Deutscher Trailer zu »There’s No Freaking Way I’ll Be Your Lover! Unless…«",
-      "url": "https://www.anime2you.de/news/1068225/theres-no-freaking-way-ill-be-your-lover-unless-synchro-trailer/",
-      "source": "anime2you.de",
-      "published": "2026-11-05T18:33:47Z",
-      "summary": "In wenigen Tagen bringt KSM Anime die Romance-Serie »There’s No Freaking Way I’ll Be Your Lover! Unless…« auf Blu-ray in den Handel. Passend dazu hat der Publisher nun einen deutsc…"
-    },
-    {
-      "title": "»Der Held ohne Klasse« stürmt die Netflix-Seriencharts",
-      "url": "https://www.anime2you.de/news/1068167/der-held-ohne-klasse-stuermt-netflix-seriencharts/",
-      "source": "anime2you.de",
-      "published": "2026-11-05T17:52:32Z",
-      "summary": "Der Fantasy-Anime »Der Held ohne Klasse: Der Aufstieg eines Talentlosen« erfreut sich auf Netflix großer Beliebtheit und ist seit einigen Tagen regelmäßig in den deutschen Top 10 d…"
-    },
-    {
-      "title": "Neue »ANIME HITS«-CD erobert die deutschen Charts mit Top-Platzierung",
-      "url": "https://www.anime2you.de/news/1068140/neue-anime-hits-cd-erobert-deutsche-charts/",
-      "source": "anime2you.de",
-      "published": "2026-11-05T17:15:27Z",
-      "summary": "Die im letzten Monat erschienene neue »ANIME HITS«-CD hat es in die deutschen Albumcharts geschafft und konnte sich dabei auf Anhieb eine der vorderen Platzierungen sichern. Wir fa…"
     }
   ],
   "timestamp": "2026-12-05T14:59:53Z",
@@ -3270,7 +3249,7 @@
     "kommende": 29,
     "aktuelle": 203,
     "abgeschlossen": 0,
-    "news": 34
+    "news": 31
   },
   "total": 232,
   "source": "anisearch.de",
@@ -3292,5 +3271,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-05T14:59:53Z"
+  "updated_at": "2026-12-06T14:59:17Z"
 }
