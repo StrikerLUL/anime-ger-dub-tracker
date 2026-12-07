@@ -3025,6 +3025,20 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "ProSieben FUN wiederholt erste »The Promised Neverland«-Staffel",
+      "url": "https://www.anime2you.de/news/1080666/prosieben-fun-wiederholt-the-promised-neverland/",
+      "source": "anime2you.de",
+      "published": "2026-12-07T11:01:21Z",
+      "summary": "Durch einen Eintrag im Programmplan von ProSieben FUN wurde bekannt, dass der Pay-TV-Sender die Mystery-Serie »The Promised Neverland« in wenigen Wochen erneut mit deutscher Verton…"
+    },
+    {
+      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 50/2026",
+      "url": "https://www.anime2you.de/news/1081768/http-anime-tv-programm-50-2026/",
+      "source": "anime2you.de",
+      "published": "2026-12-06T23:10:00Z",
+      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
+    },
+    {
       "title": "»Demon Slayer: Infinity Castle« erscheint in Deutschland auf Blu-ray",
       "url": "https://www.anime2you.de/news/1081286/demon-slayer-infinity-castle-blu-ray-release-deutschland/",
       "source": "anime2you.de",
@@ -3233,13 +3247,6 @@
       "source": "anime2you.de",
       "published": "2026-11-07T17:28:23Z",
       "summary": "Der Streaming-Dienst Crunchyroll hat sein Angebot in den letzten Tagen um zwei Neuzugänge erweitert. Wir fassen die Details zusammen. Zwei neue Inhalte verfügbar Zu den neuesten Er…"
-    },
-    {
-      "title": "Zwei weitere Anime-Neuzugänge kostenlos auf Deutsch bei Pluto TV",
-      "url": "https://www.anime2you.de/news/1068729/pluto-tv-dr-stone-und-mehr/",
-      "source": "anime2you.de",
-      "published": "2026-11-06T19:29:45Z",
-      "summary": "Der kostenlose Streaming-Dienst Pluto TV hat sein Anime-Angebot erneut mit zwei Neuzugängen aufgestockt. Wir fassen alle Details zusammen. Zwei Anime-Neuzugänge Nachdem Pluto TV be…"
     }
   ],
   "timestamp": "2026-12-05T14:59:53Z",
@@ -3249,14 +3256,11 @@
     "kommende": 29,
     "aktuelle": 203,
     "abgeschlossen": 0,
-    "news": 31
+    "news": 32
   },
   "total": 232,
   "source": "anisearch.de",
   "sources": [
-    "anilist",
-    "anisearch",
-    "jikan",
     "news"
   ],
   "version": "6.0",
@@ -3271,5 +3275,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-06T14:59:17Z"
+  "updated_at": "2026-12-07T15:52:14Z"
 }
