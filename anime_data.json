@@ -3025,6 +3025,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "ProSieben MAXX wiederholt vierte »Black Clover«-Staffel",
+      "url": "https://www.anime2you.de/news/1080642/prosieben-maxx-black-clover-staffel-4-wiederholung/",
+      "source": "anime2you.de",
+      "published": "2026-12-08T15:33:31Z",
+      "summary": "Durch einen Eintrag im Programmplan von ProSieben MAXX wurde bekannt, dass der Free-TV-Sender die vierte Staffel von »Black Clover« in wenigen Wochen erneut mit deutscher Sprachfas…"
+    },
+    {
       "title": "Nach BGH-Urteil: Über 520.000 Prime-Kunden fordern Geld zurück",
       "url": "https://www.anime2you.de/news/1082004/ueber-520-000-prime-kunden-fordern-geld-zurueck/",
       "source": "anime2you.de",
@@ -3249,7 +3256,7 @@
     "kommende": 29,
     "aktuelle": 203,
     "abgeschlossen": 0,
-    "news": 31
+    "news": 32
   },
   "total": 232,
   "source": "anisearch.de",
@@ -3271,5 +3278,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-07T18:14:43Z"
+  "updated_at": "2026-12-08T17:37:55Z"
 }
