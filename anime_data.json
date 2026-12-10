@@ -3011,6 +3011,34 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Netflix ergänzt vier weitere Neuzugänge auf Deutsch",
+      "url": "https://www.anime2you.de/news/1083454/netflix-grotesqqque-und-mehr/",
+      "source": "anime2you.de",
+      "published": "2026-12-10T18:20:51Z",
+      "summary": "Der VoD-Dienst Netflix hat sein Programm in den letzten Tagen mit einer Anime-Serie sowie einer Videospielverfilmung aufgestockt und zwei weitere Titel für diesen Monat angekündigt…"
+    },
+    {
+      "title": "HBO Max erhöht zum Jahreswechsel alle Abo-Preise in Deutschland",
+      "url": "https://www.anime2you.de/news/1083433/hbo-max-preiserhoehung-2027/",
+      "source": "anime2you.de",
+      "published": "2026-12-10T17:09:03Z",
+      "summary": "Der Streaming-Dienst HBO Max erhöht zum Jahreswechsel die Preise für sämtliche regulären Abonnements in Deutschland und Österreich. Wir fassen zusammen. Alle drei Abomodelle werden…"
+    },
+    {
+      "title": "Deutscher Trailer zeigt Anime-Klassiker »Peter Pan« erstmals in HD-Qualität",
+      "url": "https://www.anime2you.de/news/1082947/peter-pan-deutscher-hd-trailer/",
+      "source": "anime2you.de",
+      "published": "2026-12-10T10:44:02Z",
+      "summary": "Anlässlich der Veröffentlichung von »Peter Pan« auf Blu-ray hat KSM Anime kürzlich einen deutschen Trailer enthüllt, der einen Vorgeschmack auf den Anime-Klassiker in HD-Qualität b…"
+    },
+    {
+      "title": "»Higurashi«-Fortsetzung bald wieder im deutschen Fernsehen",
+      "url": "https://www.anime2you.de/news/1082964/prosieben-fun-wiederholt-higurashi-gou/",
+      "source": "anime2you.de",
+      "published": "2026-12-10T09:57:22Z",
+      "summary": "Durch Einträge im Programmplan von ProSieben FUN wurde bekannt, dass der Pay-TV-Sender die Horrorserie »Higurashi GOU« in wenigen Wochen erneut mit deutscher Vertonung ausstrahlen…"
+    },
+    {
       "title": "Disney TV streicht nächtliches Teleshopping nach fast 13 Jahren",
       "url": "https://www.anime2you.de/news/1082785/disney-tv-streicht-teleshopping/",
       "source": "anime2you.de",
@@ -3261,20 +3289,6 @@
       "source": "anime2you.de",
       "published": "2026-11-12T17:15:57Z",
       "summary": "Wer Anime-Merchandise, Manga oder andere Produkte direkt aus Japan bestellt, muss sich derzeit auf Einschränkungen beim Versand einstellen. Grund dafür sind neue Regelungen des jap…"
-    },
-    {
-      "title": "Blu-ray-Termin der zweiten »Demon Slave«-Staffel + Vorbestellung",
-      "url": "https://www.anime2you.de/news/1070298/demon-slave-staffel-blu-ray-termin/",
-      "source": "anime2you.de",
-      "published": "2026-11-11T17:04:52Z",
-      "summary": "Der Publisher peppermint anime hat heute die ersten Details zum deutschen Disc-Release der zweiten Staffel von »Demon Slave: The Chained Soldier« (jap.: »Mato Seihei no Slave«) ver…"
-    },
-    {
-      "title": "Pluto TV nimmt zwei Anime-Neuzugänge auf Deutsch ins Programm",
-      "url": "https://www.anime2you.de/news/1069625/pluto-tv-shield-hero-und-mehr/",
-      "source": "anime2you.de",
-      "published": "2026-11-10T15:02:23Z",
-      "summary": "Der kostenlose Streaming-Dienst Pluto TV hat sein Anime-Angebot erneut mit zwei Neuzugängen erweitert. Wir fassen alle Details zusammen. Zwei Anime-Neuzugänge Nachdem Pluto TV erst…"
     }
   ],
   "timestamp": "2026-12-09T19:48:09Z",
@@ -3284,7 +3298,7 @@
     "kommende": 29,
     "aktuelle": 202,
     "abgeschlossen": 0,
-    "news": 38
+    "news": 40
   },
   "total": 231,
   "source": "anisearch.de",
@@ -3306,5 +3320,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-09T19:48:09Z"
+  "updated_at": "2026-12-10T21:44:38Z"
 }
