@@ -105,19 +105,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 16972,
-      "title": "Witch on the Holy Night",
-      "url": "https://www.anisearch.de/anime/16972,mahou-tsukai-no-yoru",
-      "image": "https://cdn.anisearch.de/images/anime/cover/16/16972_400.webp",
-      "info": "Film, 1 (2026)",
-      "year": 2026,
-      "type": "Film",
-      "episodes": 1,
-      "status": "kommende",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
-    },
-    {
       "id": 19490,
       "title": "Bitte zieh dich an, Takamine!",
       "url": "https://www.anisearch.de/anime/19490,haite-kudasai-takamine-san",
@@ -1771,6 +1758,19 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
+      "id": 16972,
+      "title": "Witch on the Holy Night",
+      "url": "https://www.anisearch.de/anime/16972,mahou-tsukai-no-yoru",
+      "image": "https://cdn.anisearch.de/images/anime/cover/16/16972_400.webp",
+      "info": "Film, 1 (2026)",
+      "year": 2026,
+      "type": "Film",
+      "episodes": 1,
+      "status": "aktuelle",
+      "first_seen": "2026-09-16T12:29:01Z",
+      "expires_at": "2027-09-16T12:29:01Z"
+    },
+    {
       "id": 19963,
       "title": "You and I Are Polar Opposites",
       "url": "https://www.anisearch.de/anime/19963,seihantai-na-kimi-to-boku",
@@ -2302,7 +2302,8 @@
       "episodes": 1,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-11T22:43:53Z"
     },
     {
       "id": 19444,
@@ -3011,6 +3012,20 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "WEBTOON führt KI-Übersetzungen für deutsche Leser ein",
+      "url": "https://www.anime2you.de/news/1082080/webtoon-ki-uebersetzungen-fuer-deutsche-leser/",
+      "source": "anime2you.de",
+      "published": "2026-12-11T17:24:02Z",
+      "summary": "Um Webcomics aus aller Welt über Sprachbarrieren hinweg einem breiteren Publikum zugänglich zu machen, erweitert WEBTOON sein KI-gestütztes Übersetzungsangebot. Zu den neuen Zielmä…"
+    },
+    {
+      "title": "Deutscher Synchro-Trailer zu »Witch on the Holy Night« + Kinoplakat",
+      "url": "https://www.anime2you.de/news/1084050/witch-on-the-holy-night-synchro-trailer/",
+      "source": "anime2you.de",
+      "published": "2026-12-11T14:52:26Z",
+      "summary": "Der Streaming-Dienst Crunchyroll hat heute einen deutschen Synchro-Trailer zum kommenden Kinofilm »Witch on the Holy Night« (jap.: »Mahoutsukai no Yoru«) veröffentlicht. Das Video…"
+    },
+    {
       "title": "Netflix ergänzt vier weitere Neuzugänge auf Deutsch",
       "url": "https://www.anime2you.de/news/1083454/netflix-grotesqqque-und-mehr/",
       "source": "anime2you.de",
@@ -3275,28 +3290,14 @@
       "source": "anime2you.de",
       "published": "2026-11-13T17:00:04Z",
       "summary": "Die Veröffentlichung von »Pokémon« auf DVD und Blu-ray steht offenbar vor dem Aus. Laut dem deutschen Disc-Publisher polyband anime plant The Pokémon Company, künftig weltweit kein…"
-    },
-    {
-      "title": "Prime Video ergänzt zwei Anime-Neuzugänge auf Deutsch",
-      "url": "https://www.anime2you.de/news/1071396/prime-video-code-geass-akito-the-exiled-und-mehr/",
-      "source": "anime2you.de",
-      "published": "2026-11-13T15:51:49Z",
-      "summary": "Der Streaming-Dienst Prime Video hat sein Anime-Angebot heute um zwei neue Titel erweitert. Wir fassen alle Details zusammen. Zwei neue Anime-Titel verfügbar Zu den aktuellen Neuzu…"
-    },
-    {
-      "title": "Japan Post stoppt Versand von Onlinebestellungen nach Deutschland",
-      "url": "https://www.anime2you.de/news/1070362/japan-post-stoppt-versand-nach-deutschland/",
-      "source": "anime2you.de",
-      "published": "2026-11-12T17:15:57Z",
-      "summary": "Wer Anime-Merchandise, Manga oder andere Produkte direkt aus Japan bestellt, muss sich derzeit auf Einschränkungen beim Versand einstellen. Grund dafür sind neue Regelungen des jap…"
     }
   ],
-  "timestamp": "2026-12-09T19:48:09Z",
-  "data_changed_at": "2026-12-09T19:48:09Z",
-  "data_hash": "9d16ab479f32427934b0596621a496f5c3b52247356a24dbd76a1f7b8a4c315a",
+  "timestamp": "2026-12-11T22:43:53Z",
+  "data_changed_at": "2026-12-11T22:43:53Z",
+  "data_hash": "387cd3d3ac9925dcaa05f8940dbac3a172154ec15e27ff6b0315b7bf0ef9c8dc",
   "counts": {
-    "kommende": 29,
-    "aktuelle": 202,
+    "kommende": 28,
+    "aktuelle": 203,
     "abgeschlossen": 0,
     "news": 40
   },
@@ -3320,5 +3321,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-10T21:44:38Z"
+  "updated_at": "2026-12-11T22:43:53Z"
 }
