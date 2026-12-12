@@ -3012,6 +3012,20 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Ruffy-Sprecherin wollte eigentlich nicht am »One Piece«-Reboot mitwirken",
+      "url": "https://www.anime2you.de/news/1083192/ruffy-sprecherin-wollte-nicht-am-one-piece-reboot-mitwirken/",
+      "source": "anime2you.de",
+      "published": "2026-12-12T16:14:20Z",
+      "summary": "Obwohl die japanische Synchronsprecherin Mayumi Tanaka den Strohhutpiraten Ruffy seit mehr als 27 Jahren vertont, hatte sie zunächst Bedenken hinsichtlich ihrer Mitwirkung am komme…"
+    },
+    {
+      "title": "RTL+ und Sky wachsen zusammen und starten neue Abo-Angebote",
+      "url": "https://www.anime2you.de/news/1084024/rtl-und-sky-wachsen-zusammen/",
+      "source": "anime2you.de",
+      "published": "2026-12-12T09:50:00Z",
+      "summary": "Rund ein halbes Jahr nach der Übernahme von Sky Deutschland durch die RTL Group wachsen die Angebote beider Unternehmen zusammen. Kunden können ab sofort von mehreren neuen Kombi-A…"
+    },
+    {
       "title": "WEBTOON führt KI-Übersetzungen für deutsche Leser ein",
       "url": "https://www.anime2you.de/news/1082080/webtoon-ki-uebersetzungen-fuer-deutsche-leser/",
       "source": "anime2you.de",
@@ -3276,20 +3290,6 @@
       "source": "anime2you.de",
       "published": "2026-11-15T21:00:23Z",
       "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
-    },
-    {
-      "title": "Netflix bringt »KPop Demon Hunters«-Konzerte nach Deutschland + Termine",
-      "url": "https://www.anime2you.de/news/1071559/kpop-demon-hunters-konzerte-deutschland/",
-      "source": "anime2you.de",
-      "published": "2026-11-14T17:24:41Z",
-      "summary": "Netflix und AEG Presents gaben kürzlich die Termine der »KPop Demon Hunters Golden World Tour« bekannt. Die Konzertreise führt im nächsten Jahr auch nach Deutschland, Österreich un…"
-    },
-    {
-      "title": "polyband verliert Lizenz: Weltweites Aus für »Pokémon« auf DVD",
-      "url": "https://www.anime2you.de/news/1071426/polyband-verliert-pokemon-lizenz/",
-      "source": "anime2you.de",
-      "published": "2026-11-13T17:00:04Z",
-      "summary": "Die Veröffentlichung von »Pokémon« auf DVD und Blu-ray steht offenbar vor dem Aus. Laut dem deutschen Disc-Publisher polyband anime plant The Pokémon Company, künftig weltweit kein…"
     }
   ],
   "timestamp": "2026-12-11T22:43:53Z",
@@ -3321,5 +3321,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-11T22:43:53Z"
+  "updated_at": "2026-12-12T21:23:37Z"
 }
