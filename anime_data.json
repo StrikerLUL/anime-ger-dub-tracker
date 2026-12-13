@@ -3012,6 +3012,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 51/2026",
+      "url": "https://www.anime2you.de/news/1084925/tv-guide-51-2026/",
+      "source": "anime2you.de",
+      "published": "2026-12-13T17:45:52Z",
+      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
+    },
+    {
       "title": "Ruffy-Sprecherin wollte eigentlich nicht am »One Piece«-Reboot mitwirken",
       "url": "https://www.anime2you.de/news/1083192/ruffy-sprecherin-wollte-nicht-am-one-piece-reboot-mitwirken/",
       "source": "anime2you.de",
@@ -3283,13 +3290,6 @@
       "source": "anime2you.de",
       "published": "2026-11-16T16:17:39Z",
       "summary": "Der Streaming-Dienst Netflix hat die deutsche Synchronfassung des erfolgreichen Animationsfilms »KPop Demon Hunters« nachträglich überarbeitet. Die Songs sind ab sofort auf Deutsch…"
-    },
-    {
-      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 47/2026",
-      "url": "https://www.anime2you.de/news/1072136/anime-tv-programm-47-2026/",
-      "source": "anime2you.de",
-      "published": "2026-11-15T21:00:23Z",
-      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
     }
   ],
   "timestamp": "2026-12-11T22:43:53Z",
@@ -3321,5 +3321,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-12T21:23:37Z"
+  "updated_at": "2026-12-13T20:43:19Z"
 }
