@@ -3012,6 +3012,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Neue Streaming-Investitionspflicht: Welche Folgen drohen Anime-Anbietern?",
+      "url": "https://www.anime2you.de/news/1085048/streaming-investitionspflicht-folgen-fuer-anime-anbieter/",
+      "source": "anime2you.de",
+      "published": "2026-12-14T20:05:25Z",
+      "summary": "Union und SPD haben sich vor wenigen Tagen auf eine gesetzliche Investitionspflicht für Streaming-Dienste in Deutschland geeinigt. Der entsprechende Gesetzentwurf sieht jedoch auch…"
+    },
+    {
       "title": "TV-Guide: Anime im deutschen Fernsehen in KW 51/2026",
       "url": "https://www.anime2you.de/news/1084925/tv-guide-51-2026/",
       "source": "anime2you.de",
@@ -3283,13 +3290,6 @@
       "source": "anime2you.de",
       "published": "2026-11-18T17:10:30Z",
       "summary": "Während die KI-Regelungen von Netflix in der deutschen Synchronbranche weiterhin für Kritik sorgen, hat der Streaming-Dienst nun neue Vergütungsvereinbarungen geschlossen. Wir fass…"
-    },
-    {
-      "title": "Netflix ersetzt Originalsongs in deutscher »KPop Demon Hunters«-Fassung",
-      "url": "https://www.anime2you.de/news/1072174/netflix-ersetzt-kpop-demon-hunters-originalsongs/",
-      "source": "anime2you.de",
-      "published": "2026-11-16T16:17:39Z",
-      "summary": "Der Streaming-Dienst Netflix hat die deutsche Synchronfassung des erfolgreichen Animationsfilms »KPop Demon Hunters« nachträglich überarbeitet. Die Songs sind ab sofort auf Deutsch…"
     }
   ],
   "timestamp": "2026-12-11T22:43:53Z",
@@ -3304,9 +3304,6 @@
   "total": 231,
   "source": "anisearch.de",
   "sources": [
-    "anilist",
-    "anisearch",
-    "jikan",
     "news"
   ],
   "version": "6.0",
@@ -3321,5 +3318,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-13T20:43:19Z"
+  "updated_at": "2026-12-14T21:18:28Z"
 }
