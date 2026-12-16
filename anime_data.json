@@ -1,6 +1,187 @@
 {
   "kommende": [
     {
+      "id": 21730,
+      "title": "Dengeki Daisy",
+      "url": "https://www.anisearch.de/anime/21730,dengeki-daisy",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21730_400.webp",
+      "info": "TV-Serie, 24 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 24,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21340,
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too: Staffel 2",
+      "url": "https://www.anisearch.de/anime/21340,isekai-de-cheat-skill-o-te-ni-shita-ore-wa-genjitsu-sekai-o-mo-musou-suru-level-up-wa-jinsei-o-kaeta-dai-2-ki",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21340_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 22082,
+      "title": "Lord of Mysteries: Staffel 2",
+      "url": "https://www.anisearch.de/anime/22082,guimi-zhi-zhu-wumianren-pian",
+      "image": "https://cdn.anisearch.de/images/anime/cover/22/22082_400.webp",
+      "info": "Web, ? (2027)",
+      "year": 2027,
+      "type": "Web",
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21320,
+      "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "url": "https://www.anisearch.de/anime/21320,zatsuyou-fuyojutsu-shi-ga-jibun-no-saikyou-ni-kizuku-made",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21320_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21766,
+      "title": "Marriagetoxin: Staffel 2",
+      "url": "https://www.anisearch.de/anime/21766,marriagetoxin-dai-2-ki",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21766_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 19288,
+      "title": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "url": "https://www.anisearch.de/anime/19288,mashle-sanma-taisou-shinkakusha-saishuu-shiken-hen",
+      "image": "https://cdn.anisearch.de/images/anime/cover/19/19288_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21144,
+      "title": "One-Punch Man: Staffel 3 - Teil 2",
+      "url": "https://www.anisearch.de/anime/21144,one-punch-man-2027",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21144_400.webp",
+      "info": "TV-Serie, 13 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 13,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21997,
+      "title": "Sekiro: No Defeat",
+      "url": "https://www.anisearch.de/anime/21997,sekiro-no-defeat-2027",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21997_400.webp",
+      "info": "TV-Serie, 8 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 8,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 20380,
+      "title": "Shangri-La Frontier Staffel 3",
+      "url": "https://www.anisearch.de/anime/20380,shangri-la-frontier-kusogee-hunter-kamigee-ni-idoman-to-su-3",
+      "image": "https://cdn.anisearch.de/images/anime/cover/20/20380_400.webp",
+      "info": "TV-Serie, 24 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 24,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 19611,
+      "title": "Spice and Wolf: Merchant Meets the Wise Wolf - Staffel 2",
+      "url": "https://www.anisearch.de/anime/19611,ookami-to-koushinryou-merchant-meets-the-wise-wolf-2-ki",
+      "image": "https://cdn.anisearch.de/images/anime/cover/19/19611_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 22001,
+      "title": "SSS-Class Revival Hunter",
+      "url": "https://www.anisearch.de/anime/22001,shishite-ikiru-sss-kyuu-hunter",
+      "image": "https://cdn.anisearch.de/images/anime/cover/22/22001_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 20190,
+      "title": "The Guy She Was Interested in Wasn’t a Guy at All",
+      "url": "https://www.anisearch.de/anime/20190,kininatteru-hito-ga-otoko-ja-nakatta",
+      "image": "https://cdn.anisearch.de/images/anime/cover/20/20190_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 18713,
+      "title": "The World’s Finest Assassin Gets Reincarnated in Another World as an Aristocrat Staffel 2",
+      "url": "https://www.anisearch.de/anime/18713,sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-dai-2-ki",
+      "image": "https://cdn.anisearch.de/images/anime/cover/18/18713_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
+      "id": 21222,
+      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "url": "https://www.anisearch.de/anime/21222,mairimashita-iruma-kun-if-episode-of-mafia",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21222_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "kommende",
+      "first_seen": "2026-12-16T16:44:52Z",
+      "expires_at": "2027-12-16T16:44:52Z"
+    },
+    {
       "id": 19132,
       "title": "Demon Slave: Staffel 2",
       "url": "https://www.anisearch.de/anime/19132,mato-seihei-no-slave-2",
@@ -3278,16 +3459,16 @@
       "summary": "McDonald’s plant in Deutschland eine neue Aktion rund um »Pokémon«, bei der Fans besondere Sammelkarten und Spielzeuge erhalten können. Zudem gibt es derzeit ein exklusives Angebot…"
     }
   ],
-  "timestamp": "2026-12-16T01:48:27Z",
-  "data_changed_at": "2026-12-16T01:48:27Z",
-  "data_hash": "b94d2a9d4e100dd721cc26d9a4236681f1df082147b119801d1fd5d89b48021f",
+  "timestamp": "2026-12-16T16:44:52Z",
+  "data_changed_at": "2026-12-16T16:44:52Z",
+  "data_hash": "21dfa56d168155c04aa62a0a3e13795bb02b7d5f1bb0089a97febaca780caf26",
   "counts": {
-    "kommende": 28,
+    "kommende": 42,
     "aktuelle": 202,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 230,
+  "total": 244,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3307,5 +3488,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-16T01:48:27Z"
+  "updated_at": "2026-12-16T16:44:52Z"
 }
