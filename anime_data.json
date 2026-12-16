@@ -2735,20 +2735,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 20355,
-      "title": "Super Cube",
-      "url": "https://www.anisearch.de/anime/20355,chao-neng-lifang-chaofan-pian",
-      "image": "https://cdn.anisearch.de/images/anime/cover/20/20355_400.webp",
-      "info": "Web, 12 (2025)",
-      "year": 2025,
-      "type": "Web",
-      "episodes": 12,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-12-02T00:51:03Z"
-    },
-    {
       "id": 16578,
       "title": "Sword of the Demon Hunter: Kijin Gentôshô",
       "url": "https://www.anisearch.de/anime/16578,kijin-gentou-shou",
@@ -3012,8 +2998,36 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Crunchyroll zeigt 14 Anime-Neustarts im Winter 2027 auf Deutsch",
+      "url": "https://www.anime2you.de/news/1086051/crunchyroll-winter-2027-synchros/",
+      "source": "anime2you.de",
+      "published": "2026-12-15T18:05:13Z",
+      "summary": "Der Streaming-Dienst Crunchyroll gab heute bekannt, dass man 14 Anime-Neustarts aus der Winter-Season 2027 eine deutsche Synchronfassung spendieren wird. Um welche Serien es sich d…"
+    },
+    {
+      "title": "Ende einer Ära: SATURN schließt alle Märkte in Deutschland – bis auf einen",
+      "url": "https://www.anime2you.de/news/1085870/saturn-schliesst-fast-alle-maerkte-in-deutschland/",
+      "source": "anime2you.de",
+      "published": "2026-12-15T14:10:38Z",
+      "summary": "Die traditionsreiche Elektronikfachmarktkette SATURN zieht sich nahezu vollständig aus dem stationären Handel zurück. Bis auf eine Ausnahme sollen sämtliche verbliebenen Filialen i…"
+    },
+    {
+      "title": "»SHIBOYUGI« erscheint als Limited Edition auf Blu-ray + Vorbestellung",
+      "url": "https://www.anime2you.de/news/1080923/shiboyugi-limited-edition-blu-ray/",
+      "source": "anime2you.de",
+      "published": "2026-12-15T12:25:30Z",
+      "summary": "Der Publisher polyband anime gab vor Kurzem neue Details zum deutschen Blu-ray-Release der Mystery-Serie »SHIBOYUGI: Das Phantom-Mädchen im Spiel des Todes« bekannt. Wir fassen zus…"
+    },
+    {
       "title": "Neue Streaming-Investitionspflicht: Welche Folgen drohen Anime-Anbietern?",
       "url": "https://www.anime2you.de/news/1085048/streaming-investitionspflicht-folgen-fuer-anime-anbieter/",
+      "source": "anime2you.de",
+      "published": "2026-12-14T20:05:25Z",
+      "summary": "Union und SPD haben sich vor wenigen Tagen auf eine gesetzliche Investitionspflicht für Streaming-Dienste in Deutschland geeinigt. Der entsprechende Gesetzentwurf sieht jedoch auch…"
+    },
+    {
+      "title": "Deutschland plant neues Streaming-Gesetz: Was droht Crunchyroll und Co.?",
+      "url": "https://www.anime2you.de/news/1085048/deutschland-plant-neues-streaming-gesetz/",
       "source": "anime2you.de",
       "published": "2026-12-14T20:05:25Z",
       "summary": "Union und SPD haben sich vor wenigen Tagen auf eine gesetzliche Investitionspflicht für Streaming-Dienste in Deutschland geeinigt. Der entsprechende Gesetzentwurf sieht jedoch auch…"
@@ -3262,46 +3276,18 @@
       "source": "anime2you.de",
       "published": "2026-11-21T18:55:37Z",
       "summary": "McDonald’s plant in Deutschland eine neue Aktion rund um »Pokémon«, bei der Fans besondere Sammelkarten und Spielzeuge erhalten können. Zudem gibt es derzeit ein exklusives Angebot…"
-    },
-    {
-      "title": "Offizielle Sammelkarten zu »Jujutsu Kaisen« vorgestellt + Bilder",
-      "url": "https://www.anime2you.de/news/1074073/offizielle-jujutsu-kaisen-sammelkarten/",
-      "source": "anime2you.de",
-      "published": "2026-11-21T10:40:48Z",
-      "summary": "Das deutsche Unternehmen Sakami Merchandise hat neue Sammelkarten zur Actionserie »Jujutsu Kaisen« angekündigt, die ab sofort im AKIBA PASS SHOP vorbestellt werden können. Wir fass…"
-    },
-    {
-      "title": "Sieben neue Plüschanhänger zu »Haikyu!!« vorgestellt",
-      "url": "https://www.anime2you.de/news/1072580/sieben-haikyu-plueschanhaenger/",
-      "source": "anime2you.de",
-      "published": "2026-11-20T13:52:26Z",
-      "summary": "Das deutsche Unternehmen Sakami Merchandise hat sieben neue Plüschanhänger zu »Haikyu!!« angekündigt, die ab sofort im AKIBA PASS SHOP vorbestellbar sind. Erste Bilder der Produkte…"
-    },
-    {
-      "title": "Offizielle Sammelkarten zu »Solo Leveling« vorgestellt + Bilder",
-      "url": "https://www.anime2you.de/news/1073340/offizielle-solo-leveling-sammelkarten/",
-      "source": "anime2you.de",
-      "published": "2026-11-18T17:15:52Z",
-      "summary": "Das deutsche Unternehmen Sakami Merchandise hat neue Sammelkarten zur Actionserie »Solo Leveling« angekündigt, die ab sofort im AKIBA PASS SHOP vorbestellt werden können. Wir fasse…"
-    },
-    {
-      "title": "Netflix erhöht Zahlungen an Synchronsprecher und hält an KI-Regeln fest",
-      "url": "https://www.anime2you.de/news/1072370/netflix-erhoeht-zahlungen-an-synchronsprecher/",
-      "source": "anime2you.de",
-      "published": "2026-11-18T17:10:30Z",
-      "summary": "Während die KI-Regelungen von Netflix in der deutschen Synchronbranche weiterhin für Kritik sorgen, hat der Streaming-Dienst nun neue Vergütungsvereinbarungen geschlossen. Wir fass…"
     }
   ],
-  "timestamp": "2026-12-11T22:43:53Z",
-  "data_changed_at": "2026-12-11T22:43:53Z",
-  "data_hash": "387cd3d3ac9925dcaa05f8940dbac3a172154ec15e27ff6b0315b7bf0ef9c8dc",
+  "timestamp": "2026-12-16T01:48:27Z",
+  "data_changed_at": "2026-12-16T01:48:27Z",
+  "data_hash": "b94d2a9d4e100dd721cc26d9a4236681f1df082147b119801d1fd5d89b48021f",
   "counts": {
     "kommende": 28,
-    "aktuelle": 203,
+    "aktuelle": 202,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 231,
+  "total": 230,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3321,5 +3307,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-15T00:06:21Z"
+  "updated_at": "2026-12-16T01:48:27Z"
 }
