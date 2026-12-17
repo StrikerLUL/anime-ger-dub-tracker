@@ -2407,20 +2407,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 19718,
-      "title": "I’m the Evil Lord of an Intergalactic Empire!",
-      "url": "https://www.anisearch.de/anime/19718,ore-wa-seikan-kokka-no-akutoku-ryoushu",
-      "image": "https://cdn.anisearch.de/images/anime/cover/19/19718_400.webp",
-      "info": "TV-Serie, 12 (2025)",
-      "year": 2025,
-      "type": "TV-Serie",
-      "episodes": 12,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-12-03T05:59:54Z"
-    },
-    {
       "id": 16986,
       "title": "I’ve Been Killing Slimes for 300 Years and Maxed Out My Level: Staffel 2",
       "url": "https://www.anisearch.de/anime/16986,slime-taoshite-300-nen-shiranai-uchi-ni-level-max-ni-nattemashita-sono-ni",
@@ -3179,6 +3165,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Deutsche Kinos fordern Lockerung der FSK-Altersfreigaben",
+      "url": "https://www.anime2you.de/news/1086214/deutsche-kinos-lockerung-der-fsk-altersfreigaben/",
+      "source": "anime2you.de",
+      "published": "2026-12-16T17:05:59Z",
+      "summary": "Die Altersfreigaben für Kinofilme könnten in Deutschland künftig weniger streng gehandhabt werden. Der Hauptverband Deutscher Filmtheater (HDF) fordert eine Reform der bisherigen R…"
+    },
+    {
       "title": "Crunchyroll zeigt 14 Anime-Neustarts im Winter 2027 auf Deutsch",
       "url": "https://www.anime2you.de/news/1086051/crunchyroll-winter-2027-synchros/",
       "source": "anime2you.de",
@@ -3450,25 +3443,18 @@
       "source": "anime2you.de",
       "published": "2026-11-23T00:35:20Z",
       "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
-    },
-    {
-      "title": "Zwei neue Anime-Aktionen bei McDonald’s in Deutschland",
-      "url": "https://www.anime2you.de/news/1073980/zwei-neue-anime-aktionen-mcdonalds/",
-      "source": "anime2you.de",
-      "published": "2026-11-21T18:55:37Z",
-      "summary": "McDonald’s plant in Deutschland eine neue Aktion rund um »Pokémon«, bei der Fans besondere Sammelkarten und Spielzeuge erhalten können. Zudem gibt es derzeit ein exklusives Angebot…"
     }
   ],
-  "timestamp": "2026-12-16T16:44:52Z",
-  "data_changed_at": "2026-12-16T16:44:52Z",
-  "data_hash": "21dfa56d168155c04aa62a0a3e13795bb02b7d5f1bb0089a97febaca780caf26",
+  "timestamp": "2026-12-17T12:12:06Z",
+  "data_changed_at": "2026-12-17T12:12:06Z",
+  "data_hash": "dced49eb5672f09d0be03f41639b86f6521f78403571967bb165fd077f38e179",
   "counts": {
     "kommende": 42,
-    "aktuelle": 202,
+    "aktuelle": 201,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 244,
+  "total": 243,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3488,5 +3474,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-16T16:44:52Z"
+  "updated_at": "2026-12-17T12:12:06Z"
 }
