@@ -387,7 +387,8 @@
       "episodes": 12,
       "status": "kommende",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-18T11:51:01Z"
     },
     {
       "id": 15989,
@@ -3165,6 +3166,27 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "»Apothecary Diaries«-Sprecherin berichtet von Problemen bei Filmaufnahmen",
+      "url": "https://www.anime2you.de/news/1086498/apothecary-diaries-film-synchronaufnahmen-probleme/",
+      "source": "anime2you.de",
+      "published": "2026-12-17T16:11:17Z",
+      "summary": "Bei den Sprachaufnahmen zum ersten Kinofilm von »The Apothecary Diaries« brachte ein einziger Satz die japanische Schauspielerin Ai Mikami beinahe zur Verzweiflung, wie sie in eine…"
+    },
+    {
+      "title": "Crunchyroll verliert deutsche Synchro der ersten »Demon Slayer«-Staffel",
+      "url": "https://www.anime2you.de/news/1086904/crunchyroll-verliert-demon-slayer-synchro/",
+      "source": "anime2you.de",
+      "published": "2026-12-17T16:08:37Z",
+      "summary": "Die deutsche Synchronfassung der ersten Staffel von »Demon Slayer« (jap.: »Kimetsu no Yaiba«) ist offenbar aus dem Programm des Streaming-Dienstes Crunchyroll verschwunden. Wir fas…"
+    },
+    {
+      "title": "»Code Geass«-Sprecherin verrät Details zu C.C.s wahrem Namen",
+      "url": "https://www.anime2you.de/news/1085517/code-geass-sprecherin-details-zu-cc-s-wahrem-namen/",
+      "source": "anime2you.de",
+      "published": "2026-12-17T13:14:15Z",
+      "summary": "Die japanische Synchronsprecherin Yukana verriet anlässlich des 20-jährigen Jubiläums von »Code Geass« einige interessante Hintergründe zum geheimen Namen ihrer Figur C.C. Wir fass…"
+    },
+    {
       "title": "Deutsche Kinos fordern Lockerung der FSK-Altersfreigaben",
       "url": "https://www.anime2you.de/news/1086214/deutsche-kinos-lockerung-der-fsk-altersfreigaben/",
       "source": "anime2you.de",
@@ -3422,27 +3444,6 @@
       "source": "anime2you.de",
       "published": "2026-11-29T15:30:41Z",
       "summary": "Der neue Sci-Fi-Thriller-Anime »Fool Night« schafft es bereits wenige Tage nach seiner Veröffentlichung in die deutschen Top 10 von Netflix. Wir fassen zusammen. Platz 9 in Deutsch…"
-    },
-    {
-      "title": "Sieben neue Plüschanhänger zu »Frieren« vorgestellt",
-      "url": "https://www.anime2you.de/news/1072379/sieben-frieren-plueschanhaenger/",
-      "source": "anime2you.de",
-      "published": "2026-11-25T16:33:36Z",
-      "summary": "Das deutsche Unternehmen Sakami Merchandise hat neue Plüschanhänger zu »Frieren: Beyond Journey’s End« angekündigt, die ab sofort im AKIBA PASS SHOP vorbestellt werden können. Erst…"
-    },
-    {
-      "title": "Offizielle Sammelkarten zu »Haikyu!!« vorgestellt + Bilder",
-      "url": "https://www.anime2you.de/news/1074284/offizielle-haikyu-sammelkarten/",
-      "source": "anime2you.de",
-      "published": "2026-11-23T10:00:37Z",
-      "summary": "Das deutsche Unternehmen Sakami Merchandise bringt neue Sammelkarten zur beliebten Sportserie »Haikyu!!« auf den Markt. Die Produkte können ab sofort im AKIBA PASS SHOP vorbestellt…"
-    },
-    {
-      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 48/2026",
-      "url": "https://www.anime2you.de/news/1075001/anime-tv-programm-48-2026/",
-      "source": "anime2you.de",
-      "published": "2026-11-23T00:35:20Z",
-      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
     }
   ],
   "timestamp": "2026-12-17T12:12:06Z",
@@ -3474,5 +3475,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-17T12:12:06Z"
+  "updated_at": "2026-12-18T11:51:01Z"
 }
