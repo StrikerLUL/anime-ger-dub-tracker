@@ -3166,6 +3166,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "ProSieben MAXX zeigt zweite »Call of the Night«-Staffel als TV-Premiere",
+      "url": "https://www.anime2you.de/news/1087061/call-of-the-night-staffel-2-auf-prosieben-maxx/",
+      "source": "anime2you.de",
+      "published": "2026-12-19T17:36:02Z",
+      "summary": "Durch Einträge im Programmplan von ProSieben MAXX wurde kürzlich bekannt, dass der Free-TV-Sender die zweite Staffel von »Call of the Night« bald als deutsche TV-Premiere ausstrahl…"
+    },
+    {
       "title": "Bundestag beschließt Streaming-Gesetz mit Sonderregelung für Anime-Anbieter",
       "url": "https://www.anime2you.de/news/1087065/bundestag-beschliesst-streaming-gesetz/",
       "source": "anime2you.de",
@@ -3437,13 +3444,6 @@
       "source": "anime2you.de",
       "published": "2026-12-02T17:00:05Z",
       "summary": "Der Streaming-Dienst Netflix hat heute den konkreten Starttermin des kommenden Anime-Reboots von »One Piece« enthüllt. Einen neuen Trailer findet ihr weiter unten sowohl auf Deutsc…"
-    },
-    {
-      "title": "Termin der neuen »Pokémon«-Aktion bei McDonald’s Deutschland",
-      "url": "https://www.anime2you.de/news/1079760/pokemon-aktion-mcdonalds-deutschland-termin/",
-      "source": "anime2you.de",
-      "published": "2026-12-02T16:28:52Z",
-      "summary": "Die Fast-Food-Kette McDonald’s bringt »Pokémon« zurück ins Happy Meal: Die neue Aktion startet am morgigen 3. Dezember 2026 in Deutschland und Österreich. Fans können sich auf Samm…"
     }
   ],
   "timestamp": "2026-12-17T12:12:06Z",
@@ -3475,5 +3475,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-19T11:19:28Z"
+  "updated_at": "2026-12-20T11:27:48Z"
 }
