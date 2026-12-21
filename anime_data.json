@@ -722,10 +722,10 @@
       "title": "Black Clover: Staffel 2",
       "url": "https://www.anisearch.de/anime/20716,black-clover-2nd-season",
       "image": "https://cdn.anisearch.de/images/anime/cover/20/20716_400.webp",
-      "info": "TV-Serie, 12 (2026)",
+      "info": "TV-Serie, 13 (2026)",
       "year": 2026,
       "type": "TV-Serie",
-      "episodes": 12,
+      "episodes": 13,
       "status": "aktuelle",
       "first_seen": "2026-09-20T10:23:42Z",
       "expires_at": "2027-09-20T10:23:42Z"
@@ -1437,10 +1437,10 @@
       "title": "Psyren",
       "url": "https://www.anisearch.de/anime/21084,psyren",
       "image": "https://cdn.anisearch.de/images/anime/cover/21/21084_400.webp",
-      "info": "TV-Serie, 12 (2026)",
+      "info": "TV-Serie, 10 (2026)",
       "year": 2026,
       "type": "TV-Serie",
-      "episodes": 12,
+      "episodes": 10,
       "status": "aktuelle",
       "first_seen": "2026-09-20T10:23:42Z",
       "expires_at": "2027-09-20T10:23:42Z"
@@ -1981,7 +1981,7 @@
     {
       "id": 19504,
       "title": "A Couple of Cuckoos: Staffel 2",
-      "url": "https://www.anisearch.de/anime/19504,kakkou-no-iinazuke-2025",
+      "url": "https://www.anisearch.de/anime/19504,cuckoo-no-iinazuke-2025",
       "image": "https://cdn.anisearch.de/images/anime/cover/19/19504_400.webp",
       "info": "TV-Serie, 12 (2025)",
       "year": 2025,
@@ -3446,9 +3446,9 @@
       "summary": "Die Deutsche Telekom hat das Senderportfolio von MagentaTV um einen Anime-Kanal reduziert: Der kostenlose FAST-Channel »Naruto« ist bereits seit einiger Zeit nicht mehr empfangbar.…"
     }
   ],
-  "timestamp": "2026-12-17T12:12:06Z",
-  "data_changed_at": "2026-12-17T12:12:06Z",
-  "data_hash": "dced49eb5672f09d0be03f41639b86f6521f78403571967bb165fd077f38e179",
+  "timestamp": "2026-12-21T13:56:58Z",
+  "data_changed_at": "2026-12-21T13:56:58Z",
+  "data_hash": "94858342cd23c14d5412e6851349e40ff667234a29d613c581d5112841853f20",
   "counts": {
     "kommende": 42,
     "aktuelle": 201,
@@ -3458,6 +3458,9 @@
   "total": 243,
   "source": "anisearch.de",
   "sources": [
+    "anilist",
+    "anisearch",
+    "jikan",
     "news"
   ],
   "version": "6.0",
@@ -3472,5 +3475,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-21T12:06:06Z"
+  "updated_at": "2026-12-21T13:56:58Z"
 }
