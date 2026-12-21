@@ -3166,6 +3166,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 52/2026",
+      "url": "https://www.anime2you.de/news/1088255/tv-guide-52-2026/",
+      "source": "anime2you.de",
+      "published": "2026-12-20T17:30:51Z",
+      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
+    },
+    {
       "title": "ProSieben MAXX zeigt zweite »Call of the Night«-Staffel als TV-Premiere",
       "url": "https://www.anime2you.de/news/1087061/call-of-the-night-staffel-2-auf-prosieben-maxx/",
       "source": "anime2you.de",
@@ -3437,13 +3444,6 @@
       "source": "anime2you.de",
       "published": "2026-12-03T12:18:11Z",
       "summary": "Die Deutsche Telekom hat das Senderportfolio von MagentaTV um einen Anime-Kanal reduziert: Der kostenlose FAST-Channel »Naruto« ist bereits seit einiger Zeit nicht mehr empfangbar.…"
-    },
-    {
-      "title": "Netflix enthüllt Termin des »One Piece«-Reboots + Synchro-Trailer",
-      "url": "https://www.anime2you.de/news/1080122/netflix-one-piece-reboot-termin/",
-      "source": "anime2you.de",
-      "published": "2026-12-02T17:00:05Z",
-      "summary": "Der Streaming-Dienst Netflix hat heute den konkreten Starttermin des kommenden Anime-Reboots von »One Piece« enthüllt. Einen neuen Trailer findet ihr weiter unten sowohl auf Deutsc…"
     }
   ],
   "timestamp": "2026-12-17T12:12:06Z",
@@ -3458,9 +3458,6 @@
   "total": 243,
   "source": "anisearch.de",
   "sources": [
-    "anilist",
-    "anisearch",
-    "jikan",
     "news"
   ],
   "version": "6.0",
@@ -3475,5 +3472,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-20T11:27:48Z"
+  "updated_at": "2026-12-21T12:06:06Z"
 }
