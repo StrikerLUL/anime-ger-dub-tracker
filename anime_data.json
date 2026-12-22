@@ -3166,6 +3166,27 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Crunchyroll bringt verschwundene »Demon Slayer«-Synchro zurück",
+      "url": "https://www.anime2you.de/news/1088662/crunchyroll-bringt-demon-slayer-synchro-zurueck/",
+      "source": "anime2you.de",
+      "published": "2026-12-22T13:10:59Z",
+      "summary": "Nachdem wir vor wenigen Tagen über das mysteriöse Verschwinden der deutschen Synchronfassung der ersten Staffel von »Demon Slayer« bei Crunchyroll berichtet haben, gibt es nun bere…"
+    },
+    {
+      "title": "Ausgerechnet an Weihnachten zeigt ProSieben MAXX einen verstörenden Horrorfilm",
+      "url": "https://www.anime2you.de/news/1088623/prosieben-maxx-zeigt-verstoerenden-horrorfilm/",
+      "source": "anime2you.de",
+      "published": "2026-12-22T12:46:25Z",
+      "summary": "Während an Weihnachten traditionell zahlreiche Familienfilme über die deutschen und österreichischen Fernsehbildschirme flimmern, hat ProSieben MAXX für den ersten Weihnachtsfeiert…"
+    },
+    {
+      "title": "Red Bull bringt große »One Piece«-Aktion nach Deutschland",
+      "url": "https://www.anime2you.de/news/1088323/red-bull-bringt-one-piece-aktion-nach-deutschland/",
+      "source": "anime2you.de",
+      "published": "2026-12-21T15:52:06Z",
+      "summary": "Der Getränkehersteller Red Bull und das japanische Unternehmen Bandai haben vor Kurzem angekündigt, ihren gemeinsamen »One Piece«-Wettbewerb im kommenden Jahr erstmals weltweit aus…"
+    },
+    {
       "title": "TV-Guide: Anime im deutschen Fernsehen in KW 52/2026",
       "url": "https://www.anime2you.de/news/1088255/tv-guide-52-2026/",
       "source": "anime2you.de",
@@ -3423,27 +3444,6 @@
       "source": "anime2you.de",
       "published": "2026-12-03T18:28:43Z",
       "summary": "Für viele gehört »Das letzte Einhorn« genauso zu Weihnachten wie der geschmückte Tannenbaum. Auch in diesem Jahr ist der Zeichentrickklassiker wieder im deutschen und österreichisc…"
-    },
-    {
-      "title": "McDonald’s Deutschland enthüllt Trailer und neue Bilder zur »Pokémon«-Aktion",
-      "url": "https://www.anime2you.de/news/1080299/mcdonalds-pokemon-aktion-trailer-bilder/",
-      "source": "anime2you.de",
-      "published": "2026-12-03T18:22:44Z",
-      "summary": "Die Fast-Food-Kette McDonald’s feiert das Comeback von »Pokémon« im Happy Meal mit einem eigens produzierten Werbespot, den ihr euch weiter unten in diesem Artikel ansehen könnt. Z…"
-    },
-    {
-      "title": "Die größten Anime-Suchtrends des Jahres 2026 laut Yahoo! Japan",
-      "url": "https://www.anime2you.de/news/1080327/yahoo-japan-suchtrends-des-jahres-2026/",
-      "source": "anime2you.de",
-      "published": "2026-12-03T18:15:48Z",
-      "summary": "Die Suchmaschine Yahoo! Japan hat heute die Ergebnisse ihrer alljährlichen »Search Awards« veröffentlicht. Doch welche Anime und Synchronsprecher konnten im Laufe des Jahres 2026 b…"
-    },
-    {
-      "title": "MagentaTV schaltet »Naruto«-Sender ohne Vorankündigung ab",
-      "url": "https://www.anime2you.de/news/1079790/magentatv-schaltet-naruto-sender-ab/",
-      "source": "anime2you.de",
-      "published": "2026-12-03T12:18:11Z",
-      "summary": "Die Deutsche Telekom hat das Senderportfolio von MagentaTV um einen Anime-Kanal reduziert: Der kostenlose FAST-Channel »Naruto« ist bereits seit einiger Zeit nicht mehr empfangbar.…"
     }
   ],
   "timestamp": "2026-12-21T13:56:58Z",
@@ -3475,5 +3475,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-21T13:56:58Z"
+  "updated_at": "2026-12-22T13:21:47Z"
 }
