@@ -351,19 +351,6 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
-      "id": 19712,
-      "title": "Yaiba: Samurai Legend",
-      "url": "https://www.anisearch.de/anime/19712,shin-samurai-den-yaiba",
-      "image": "https://cdn.anisearch.de/images/anime/cover/19/19712_400.webp",
-      "info": "TV-Serie, 24 (2025)",
-      "year": 2025,
-      "type": "TV-Serie",
-      "episodes": 24,
-      "status": "kommende",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
-    },
-    {
       "id": 18892,
       "title": "Isekai Onsen Paradise",
       "url": "https://www.anisearch.de/anime/18892,meitou-isekai-no-yu-kaitaku-ki-arafoo-onsen-mania-no-tensei-saki-wa-nonbiri-onsen-tengoku-deshita",
@@ -2457,7 +2444,8 @@
       "episodes": 1,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-23T12:57:05Z"
     },
     {
       "id": 19513,
@@ -3137,6 +3125,19 @@
       "expires_at": "2027-09-16T12:29:01Z"
     },
     {
+      "id": 19712,
+      "title": "Yaiba: Samurai Legend",
+      "url": "https://www.anisearch.de/anime/19712,shin-samurai-den-yaiba",
+      "image": "https://cdn.anisearch.de/images/anime/cover/19/19712_400.webp",
+      "info": "TV-Serie, 24 (2025)",
+      "year": 2025,
+      "type": "TV-Serie",
+      "episodes": 24,
+      "status": "aktuelle",
+      "first_seen": "2026-09-16T12:29:01Z",
+      "expires_at": "2027-09-16T12:29:01Z"
+    },
+    {
       "id": 19627,
       "title": "Yandere Dark Elf: She Chased Me All the Way from Another World!",
       "url": "https://www.anisearch.de/anime/19627,chotto-dake-ai-ga-omoi-dark-elf-ga-isekai-kara-oikakete-kita",
@@ -3165,6 +3166,13 @@
   ],
   "abgeschlossen": [],
   "news": [
+    {
+      "title": "Zwei Prime-Video-Channels bieten zehn Anime-Klassiker auf Deutsch an",
+      "url": "https://www.anime2you.de/news/1088709/zehn-anime-klassiker-prime-video-channels/",
+      "source": "anime2you.de",
+      "published": "2026-12-22T16:21:18Z",
+      "summary": "Gleich zehn beliebte Anime-Filmklassiker aus dem Hause Studio Ghibli und dessen Vorgängerstudio sind derzeit für begrenzte Zeit über zwei kostenpflichtige Channels bei Prime Video…"
+    },
     {
       "title": "Crunchyroll bringt verschwundene »Demon Slayer«-Synchro zurück",
       "url": "https://www.anime2you.de/news/1088662/crunchyroll-bringt-demon-slayer-synchro-zurueck/",
@@ -3437,21 +3445,14 @@
       "source": "anime2you.de",
       "published": "2026-12-05T13:18:06Z",
       "summary": "Am morgigen Nikolaustag kommen Anime-Fans beim Pay-TV-Sender ProSieben FUN auf ihre Kosten: Ein großer Ghibli-Marathon mit zehn Filmklassikern steht auf dem Programm. Wir fassen zu…"
-    },
-    {
-      "title": "RTL ZWEI zeigt »Das letzte Einhorn« auch an Weihnachten 2026",
-      "url": "https://www.anime2you.de/news/1080346/das-letzte-einhorn-weihnachten-2026-termine/",
-      "source": "anime2you.de",
-      "published": "2026-12-03T18:28:43Z",
-      "summary": "Für viele gehört »Das letzte Einhorn« genauso zu Weihnachten wie der geschmückte Tannenbaum. Auch in diesem Jahr ist der Zeichentrickklassiker wieder im deutschen und österreichisc…"
     }
   ],
-  "timestamp": "2026-12-21T13:56:58Z",
-  "data_changed_at": "2026-12-21T13:56:58Z",
-  "data_hash": "94858342cd23c14d5412e6851349e40ff667234a29d613c581d5112841853f20",
+  "timestamp": "2026-12-23T12:57:05Z",
+  "data_changed_at": "2026-12-23T12:57:05Z",
+  "data_hash": "081eca5044fc2379d40be702d576b0845eb187ac254fa0e4911d9ec8e0df007b",
   "counts": {
-    "kommende": 42,
-    "aktuelle": 201,
+    "kommende": 41,
+    "aktuelle": 202,
     "abgeschlossen": 0,
     "news": 40
   },
@@ -3475,5 +3476,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-22T13:21:47Z"
+  "updated_at": "2026-12-23T12:57:05Z"
 }
