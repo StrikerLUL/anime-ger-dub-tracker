@@ -939,6 +939,19 @@
       "expires_at": "2027-09-20T10:23:42Z"
     },
     {
+      "id": 21008,
+      "title": "Disney Twisted-Wonderland: Die Serie - Episode of Savanaclaw",
+      "url": "https://www.anisearch.de/anime/21008,disney-twisted-wonderland-the-animation-episode-of-savanaclaw",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21008_400.webp",
+      "info": "Web, 8 (2026)",
+      "year": 2026,
+      "type": "Web",
+      "episodes": 8,
+      "status": "aktuelle",
+      "first_seen": "2026-12-24T13:01:36Z",
+      "expires_at": "2027-12-24T13:01:36Z"
+    },
+    {
       "id": 18998,
       "title": "Dorohedoro: Staffel 2",
       "url": "https://www.anisearch.de/anime/18998,dorohedoro-season-2",
@@ -2992,7 +3005,8 @@
       "episodes": 12,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-24T13:01:36Z"
     },
     {
       "id": 19769,
@@ -3447,16 +3461,16 @@
       "summary": "Am morgigen Nikolaustag kommen Anime-Fans beim Pay-TV-Sender ProSieben FUN auf ihre Kosten: Ein großer Ghibli-Marathon mit zehn Filmklassikern steht auf dem Programm. Wir fassen zu…"
     }
   ],
-  "timestamp": "2026-12-23T12:57:05Z",
-  "data_changed_at": "2026-12-23T12:57:05Z",
-  "data_hash": "081eca5044fc2379d40be702d576b0845eb187ac254fa0e4911d9ec8e0df007b",
+  "timestamp": "2026-12-24T13:01:36Z",
+  "data_changed_at": "2026-12-24T13:01:36Z",
+  "data_hash": "186f003134a05b05bf39027b85c09c932cacde3f0be814612c4b0e511afd03e6",
   "counts": {
     "kommende": 41,
-    "aktuelle": 202,
+    "aktuelle": 203,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 243,
+  "total": 244,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3476,5 +3490,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-23T12:57:05Z"
+  "updated_at": "2026-12-24T13:01:36Z"
 }
