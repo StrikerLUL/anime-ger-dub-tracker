@@ -536,6 +536,19 @@
   ],
   "aktuelle": [
     {
+      "id": 21731,
+      "title": "Falsche Engel, wahre Liebe?",
+      "url": "https://www.anisearch.de/anime/21731,koiseyo-mayakashi-tenshi-domo",
+      "image": "https://cdn.anisearch.de/images/anime/cover/21/21731_400.webp",
+      "info": "TV-Serie, 12 (2027)",
+      "year": 2027,
+      "type": "TV-Serie",
+      "episodes": 12,
+      "status": "aktuelle",
+      "first_seen": "2026-12-25T12:54:44Z",
+      "expires_at": "2027-12-25T12:54:44Z"
+    },
+    {
       "id": 18939,
       "title": "The One Piece",
       "url": "https://www.anisearch.de/anime/18939,the-one-piece",
@@ -1067,6 +1080,19 @@
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
       "expires_at": "2027-09-16T12:29:01Z"
+    },
+    {
+      "id": 19756,
+      "title": "Grotesqqque",
+      "url": "https://www.anisearch.de/anime/19756,grotesqqque",
+      "image": "https://cdn.anisearch.de/images/anime/cover/19/19756_400.webp",
+      "info": "Film, 3 (2026)",
+      "year": 2026,
+      "type": "Film",
+      "episodes": 3,
+      "status": "aktuelle",
+      "first_seen": "2026-12-25T12:54:44Z",
+      "expires_at": "2027-12-25T12:54:44Z"
     },
     {
       "id": 19267,
@@ -2914,7 +2940,8 @@
       "episodes": 24,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-25T12:54:44Z"
     },
     {
       "id": 19133,
@@ -3175,11 +3202,19 @@
       "episodes": 13,
       "status": "aktuelle",
       "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z"
+      "expires_at": "2027-09-16T12:29:01Z",
+      "missing_since": "2026-12-25T12:54:44Z"
     }
   ],
   "abgeschlossen": [],
   "news": [
+    {
+      "title": "»Detektiv Conan« erhält exklusive Manga-Luxusausgabe + Design",
+      "url": "https://www.anime2you.de/news/1086509/detektiv-conan-erhaelt-exklusive-luxusausgabe/",
+      "source": "anime2you.de",
+      "published": "2026-12-24T16:11:38Z",
+      "summary": "Der Verlag Egmont Manga spendiert der Manga-Vorlage zum Krimi-Anime »Detektiv Conan« im nächsten Jahr eine exklusiv für den deutschen Markt zusammengestellte Luxusausgabe. Eine Vor…"
+    },
     {
       "title": "Zwei Prime-Video-Channels bieten zehn Anime-Klassiker auf Deutsch an",
       "url": "https://www.anime2you.de/news/1088709/zehn-anime-klassiker-prime-video-channels/",
@@ -3452,25 +3487,18 @@
       "source": "anime2you.de",
       "published": "2026-12-06T14:46:22Z",
       "summary": "Gute Nachrichten für alle Fans von »Demon Slayer«, die auf einen Disc-Release des ersten »Infinity Castle«-Films warten: Wie Crunchyroll nun bestätigte, soll der Kinohit demnächst…"
-    },
-    {
-      "title": "Zehn Ghibli-Filme am Sonntag im deutschen Fernsehen",
-      "url": "https://www.anime2you.de/news/1081013/zehn-ghibli-filme-auf-prosieben-fun/",
-      "source": "anime2you.de",
-      "published": "2026-12-05T13:18:06Z",
-      "summary": "Am morgigen Nikolaustag kommen Anime-Fans beim Pay-TV-Sender ProSieben FUN auf ihre Kosten: Ein großer Ghibli-Marathon mit zehn Filmklassikern steht auf dem Programm. Wir fassen zu…"
     }
   ],
-  "timestamp": "2026-12-24T13:01:36Z",
-  "data_changed_at": "2026-12-24T13:01:36Z",
-  "data_hash": "186f003134a05b05bf39027b85c09c932cacde3f0be814612c4b0e511afd03e6",
+  "timestamp": "2026-12-25T12:54:44Z",
+  "data_changed_at": "2026-12-25T12:54:44Z",
+  "data_hash": "fb50148b64d43b8d7373c795c90b7572fabd471612e8f93540f376ff772fcf23",
   "counts": {
     "kommende": 41,
-    "aktuelle": 203,
+    "aktuelle": 205,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 244,
+  "total": 246,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3490,5 +3518,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-24T13:01:36Z"
+  "updated_at": "2026-12-25T12:54:44Z"
 }
