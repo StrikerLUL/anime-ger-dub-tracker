@@ -2487,20 +2487,6 @@
       "missing_since": "2026-12-23T12:57:05Z"
     },
     {
-      "id": 19513,
-      "title": "Kaiju No. 8: Mission Recon",
-      "url": "https://www.anisearch.de/anime/19513,kaijuu-8-gou-dai-1-ki-soushuuhen",
-      "image": "https://cdn.anisearch.de/images/anime/cover/19/19513_400.webp",
-      "info": "Film, 1 (2025)",
-      "year": 2025,
-      "type": "Film",
-      "episodes": 1,
-      "status": "aktuelle",
-      "first_seen": "2026-09-16T12:29:01Z",
-      "expires_at": "2027-09-16T12:29:01Z",
-      "missing_since": "2026-12-11T22:43:53Z"
-    },
-    {
       "id": 19444,
       "title": "Kaiju No. 8: Staffel 2",
       "url": "https://www.anisearch.de/anime/19444,kaijuu-8-gou-dai-2-ki",
@@ -3209,6 +3195,27 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Manga-Neuheiten im Januar 2027 im Überblick",
+      "url": "https://www.anime2you.de/news/1086190/manga-neuheiten-januar-2027/",
+      "source": "anime2you.de",
+      "published": "2026-12-25T20:35:13Z",
+      "summary": "Zum Start ins neue Jahr erwartet euch wieder jede Menge Lesestoff! Welche Manga, Webtoons und Light Novels im Januar 2027 auf Deutsch in den Handel kommen, erfahrt ihr in unserer m…"
+    },
+    {
+      "title": "Alle Anime-Filme im Januar 2027 auf ProSieben MAXX",
+      "url": "https://www.anime2you.de/news/1088431/prosieben-maxx-filme-januar-2027/",
+      "source": "anime2you.de",
+      "published": "2026-12-25T20:30:36Z",
+      "summary": "Der Free-TV-Sender ProSieben MAXX zeigt auch im Januar 2027 wieder mehrere Anime-Filme mit deutscher Sprachfassung. Wir geben euch einen Überblick. Vier Anime-Filme im Januar 2027…"
+    },
+    {
+      "title": "Anime-Neuheiten im Januar 2027 auf DVD und Blu-ray",
+      "url": "https://www.anime2you.de/news/1086157/disc-neuheiten-januar-2027/",
+      "source": "anime2you.de",
+      "published": "2026-12-25T20:25:41Z",
+      "summary": "Auch im Januar 2027 bringen die deutschen Anime-Publisher wieder zahlreiche Serien und Filme auf DVD und Blu-ray in den Handel. Wir stellen euch die Disc-Neuheiten des ersten Monat…"
+    },
+    {
       "title": "»Detektiv Conan« erhält exklusive Manga-Luxusausgabe + Design",
       "url": "https://www.anime2you.de/news/1086509/detektiv-conan-erhaelt-exklusive-luxusausgabe/",
       "source": "anime2you.de",
@@ -3466,39 +3473,18 @@
       "source": "anime2you.de",
       "published": "2026-12-07T16:31:27Z",
       "summary": "Die im Jahr 2022 von Amazon angehobenen Prime-Gebühren haben die bislang größte Verbraucher-Sammelklage Deutschlands ausgelöst. Inzwischen fordern mehr als 520.000 Kunden eine Rück…"
-    },
-    {
-      "title": "ProSieben FUN wiederholt erste »The Promised Neverland«-Staffel",
-      "url": "https://www.anime2you.de/news/1080666/prosieben-fun-wiederholt-the-promised-neverland/",
-      "source": "anime2you.de",
-      "published": "2026-12-07T11:01:21Z",
-      "summary": "Durch einen Eintrag im Programmplan von ProSieben FUN wurde bekannt, dass der Pay-TV-Sender die Mystery-Serie »The Promised Neverland« in wenigen Wochen erneut mit deutscher Verton…"
-    },
-    {
-      "title": "TV-Guide: Anime im deutschen Fernsehen in KW 50/2026",
-      "url": "https://www.anime2you.de/news/1081768/http-anime-tv-programm-50-2026/",
-      "source": "anime2you.de",
-      "published": "2026-12-06T23:10:00Z",
-      "summary": "Passend zum Start der neuen Woche präsentieren wir euch unseren aktuellen Anime-TV-Guide für alle Free- und Pay-TV-Sender, damit ihr keine Sendung verpasst! Premieren und Highlight…"
-    },
-    {
-      "title": "»Demon Slayer: Infinity Castle« erscheint in Deutschland auf Blu-ray",
-      "url": "https://www.anime2you.de/news/1081286/demon-slayer-infinity-castle-blu-ray-release-deutschland/",
-      "source": "anime2you.de",
-      "published": "2026-12-06T14:46:22Z",
-      "summary": "Gute Nachrichten für alle Fans von »Demon Slayer«, die auf einen Disc-Release des ersten »Infinity Castle«-Films warten: Wie Crunchyroll nun bestätigte, soll der Kinohit demnächst…"
     }
   ],
-  "timestamp": "2026-12-25T12:54:44Z",
-  "data_changed_at": "2026-12-25T12:54:44Z",
-  "data_hash": "fb50148b64d43b8d7373c795c90b7572fabd471612e8f93540f376ff772fcf23",
+  "timestamp": "2026-12-26T12:14:05Z",
+  "data_changed_at": "2026-12-26T12:14:05Z",
+  "data_hash": "e40600fc7be20171cb5784dafd46170b6aad46017ba9ecd13dbe72dcf01a6bc4",
   "counts": {
     "kommende": 41,
-    "aktuelle": 205,
+    "aktuelle": 204,
     "abgeschlossen": 0,
     "news": 40
   },
-  "total": 246,
+  "total": 245,
   "source": "anisearch.de",
   "sources": [
     "anilist",
@@ -3518,5 +3504,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-25T12:54:44Z"
+  "updated_at": "2026-12-26T12:14:05Z"
 }
