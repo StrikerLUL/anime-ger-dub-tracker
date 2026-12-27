@@ -759,7 +759,7 @@
     {
       "id": 20376,
       "title": "Blue Box: Staffel 2",
-      "url": "https://www.anisearch.de/anime/20376,ao-no-hako-2",
+      "url": "https://www.anisearch.de/anime/20376,ao-no-hako-season-2",
       "image": "https://cdn.anisearch.de/images/anime/cover/20/20376_400.webp",
       "info": "TV-Serie, 12 (2026)",
       "year": 2026,
@@ -3475,9 +3475,9 @@
       "summary": "Die im Jahr 2022 von Amazon angehobenen Prime-Gebühren haben die bislang größte Verbraucher-Sammelklage Deutschlands ausgelöst. Inzwischen fordern mehr als 520.000 Kunden eine Rück…"
     }
   ],
-  "timestamp": "2026-12-26T12:14:05Z",
-  "data_changed_at": "2026-12-26T12:14:05Z",
-  "data_hash": "e40600fc7be20171cb5784dafd46170b6aad46017ba9ecd13dbe72dcf01a6bc4",
+  "timestamp": "2026-12-27T12:28:26Z",
+  "data_changed_at": "2026-12-27T12:28:26Z",
+  "data_hash": "26da5e8d3c2b0aa779bd52e7d7b3576a33ec1ff0ff6b847f71f96765c6911c6d",
   "counts": {
     "kommende": 41,
     "aktuelle": 204,
@@ -3504,5 +3504,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-26T12:14:05Z"
+  "updated_at": "2026-12-27T12:28:26Z"
 }
