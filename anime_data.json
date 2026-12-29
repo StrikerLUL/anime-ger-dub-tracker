@@ -1463,10 +1463,10 @@
       "title": "Psyren",
       "url": "https://www.anisearch.de/anime/21084,psyren",
       "image": "https://cdn.anisearch.de/images/anime/cover/21/21084_400.webp",
-      "info": "TV-Serie, 10 (2026)",
+      "info": "TV-Serie, 13 (2026)",
       "year": 2026,
       "type": "TV-Serie",
-      "episodes": 10,
+      "episodes": 13,
       "status": "aktuelle",
       "first_seen": "2026-09-20T10:23:42Z",
       "expires_at": "2027-09-20T10:23:42Z"
@@ -3195,6 +3195,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "»One Piece«-Reboot bringt langjährige Nami-Sprecherin zum Weinen",
+      "url": "https://www.anime2you.de/news/1089888/one-piece-reboot-bringt-nami-sprecherin-zum-weinen/",
+      "source": "anime2you.de",
+      "published": "2026-12-28T17:32:34Z",
+      "summary": "Die Arbeit am kommenden »One Piece«-Reboot von Netflix ging der japanischen Nami-Sprecherin Akemi Okamura derart nahe, dass sie nach Abschluss der Sprachaufnahmen nicht mehr aufhör…"
+    },
+    {
       "title": "»DAN DA DAN«-Sprecher verrät kurioses Detail zur dritten Staffel",
       "url": "https://www.anime2you.de/news/1089880/dan-da-dan-sprecher-kurioses-detail-dritte-staffel/",
       "source": "anime2you.de",
@@ -3466,18 +3473,11 @@
       "source": "anime2you.de",
       "published": "2026-12-09T14:30:57Z",
       "summary": "Der Streaming-Dienst Crunchyroll hat heute neue Details zum deutschen Kinostart des ersten Films zu »The Apothecary Diaries« (Die Tagebücher der Apothekerin) verkündet. Wir fassen…"
-    },
-    {
-      "title": "Offizielles »Frieren«-Konzert kommt nach Deutschland + Tickets",
-      "url": "https://www.anime2you.de/news/1082988/frieren-konzert-in-deutschland/",
-      "source": "anime2you.de",
-      "published": "2026-12-09T14:20:45Z",
-      "summary": "Die Musik der beliebten Fantasy-Anime-Serie »Frieren: Nach dem Ende der Reise« ist im kommenden Jahr erstmals im Rahmen eines offiziellen Orchesterkonzerts live in Deutschland zu h…"
     }
   ],
-  "timestamp": "2026-12-27T12:28:26Z",
-  "data_changed_at": "2026-12-27T12:28:26Z",
-  "data_hash": "26da5e8d3c2b0aa779bd52e7d7b3576a33ec1ff0ff6b847f71f96765c6911c6d",
+  "timestamp": "2026-12-29T14:21:28Z",
+  "data_changed_at": "2026-12-29T14:21:28Z",
+  "data_hash": "978279fa7c1787fa564e7ca9a44a8c544529f2f5e94bbb11fd7cb433c785907f",
   "counts": {
     "kommende": 41,
     "aktuelle": 204,
@@ -3504,5 +3504,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-28T15:17:56Z"
+  "updated_at": "2026-12-29T14:21:28Z"
 }
