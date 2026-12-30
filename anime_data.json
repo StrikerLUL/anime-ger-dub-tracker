@@ -3195,6 +3195,13 @@
   "abgeschlossen": [],
   "news": [
     {
+      "title": "Sieben neue Plüschanhänger zu »Jujutsu Kaisen« vorgestellt",
+      "url": "https://www.anime2you.de/news/1072511/sieben-jujutsu-kaisen-plueschanhaenger/",
+      "source": "anime2you.de",
+      "published": "2026-12-30T10:00:21Z",
+      "summary": "Das deutsche Unternehmen Sakami Merchandise hat sieben neue Plüschanhänger zu »Jujutsu Kaisen« angekündigt, die ab sofort im AKIBA PASS SHOP vorbestellbar sind. Erste Bilder der Pr…"
+    },
+    {
       "title": "»One Piece«-Reboot bringt langjährige Nami-Sprecherin zum Weinen",
       "url": "https://www.anime2you.de/news/1089888/one-piece-reboot-bringt-nami-sprecherin-zum-weinen/",
       "source": "anime2you.de",
@@ -3466,13 +3473,6 @@
       "source": "anime2you.de",
       "published": "2026-12-09T16:51:20Z",
       "summary": "Die zunehmenden politischen Spannungen zwischen Japan und China haben offenbar auch erhebliche Auswirkungen auf die Anime-Branche. Die bekannte »Evangelion«-Synchronsprecherin Megu…"
-    },
-    {
-      "title": "Deutscher Kinostart von »Die Tagebücher der Apothekerin: Late Lady’s Treasure«",
-      "url": "https://www.anime2you.de/news/1083003/tagebuecher-der-apothekerin-film-kinostart/",
-      "source": "anime2you.de",
-      "published": "2026-12-09T14:30:57Z",
-      "summary": "Der Streaming-Dienst Crunchyroll hat heute neue Details zum deutschen Kinostart des ersten Films zu »The Apothecary Diaries« (Die Tagebücher der Apothekerin) verkündet. Wir fassen…"
     }
   ],
   "timestamp": "2026-12-29T14:21:28Z",
@@ -3504,5 +3504,5 @@
     "abgeschlossen: 160 Eintrag/Einträge entfernt, die bereits in 'aktuelle' stehen",
     "Filter greift nicht: 'aktuelle' und 'abgeschlossen' liefern zu 100% dieselben Anime – bitte CATEGORY_PARAMS in tracker/sources/anisearch.py gegen anisearch.de prüfen"
   ],
-  "updated_at": "2026-12-29T14:21:28Z"
+  "updated_at": "2026-12-30T13:29:50Z"
 }
